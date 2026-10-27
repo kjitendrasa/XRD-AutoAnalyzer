@@ -1,0 +1,30 @@
+# XRD AutoAnalyzer (Version JIT1.0.0) — Python dependencies
+# Developed by Dr. Jitendra Sambhaji Kounsalye
+#
+# Python >= 3.10 is required.
+# Tested with two stacks:
+#   minimum: Python 3.10, streamlit 1.42, numpy 1.26, scipy 1.11, pandas 2.1, matplotlib 3.8,
+#            altair 5.2, openpyxl 3.1.2, pillow 10.2, gemmi 0.6.5, requests 2.31
+#   current: Python 3.13, streamlit 1.65, numpy 2.5, scipy 1.18, pandas 3.0, matplotlib 3.11,
+#            altair 6.3, openpyxl 3.1.5, pillow 12.3, gemmi 0.7.5, requests 2.34
+#
+# Install with:  pip install -r requirements.txt
+
+# --- core (required) ---
+streamlit>=1.42,<2
+numpy>=1.26,<3
+scipy>=1.11,<2
+pandas>=2.1,<4
+matplotlib>=3.8,<4
+altair>=5.2,<7
+openpyxl>=3.1.2,<4
+pillow>=10.2
+
+# --- crystallography (recommended) ---
+# complete reflection conditions of all 230 space groups; without it only lattice-centring
+# conditions are applied
+gemmi>=0.6.5
+
+# --- online structure search (optional) ---
+# needed only for the Crystallography Open Database (COD) search in Stage 2
+requests>=2.31

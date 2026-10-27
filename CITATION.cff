@@ -1,0 +1,44 @@
+cff-version: 1.2.0
+message: "If you use this software in your research, please cite it using the metadata below. Please also cite the accompanying article in Computer Physics Communications once it is published (see 'preferred-citation')."
+type: software
+title: "XRD AutoAnalyzer"
+abstract: "XRD AutoAnalyzer is an open-source Python/Streamlit application for the automated analysis of powder and thin-film X-ray diffraction patterns. A progressive, auto-locking workflow guides the user from raw instrument files through user-validated peak detection, multi-phase identification and indexing (constrained global search with supercell suppression), Cohen least-squares lattice refinement, profile fitting and Scherrer/Williamson-Hall line-broadening analysis, to publication-grade figures, spreadsheets, CIF files and FullProf/GSAS-II data files. Sample series (e.g. doping series) are processed in batch with peak tracking and trend graphs."
+version: "JIT1.0.0"
+date-released: "2026-10-25"
+license: MIT
+repository-code: "https://github.com/GITHUB-USERNAME/REPOSITORY-NAME"
+# doi: "10.5281/zenodo.XXXXXXX"      # add the Zenodo DOI after archiving a release
+keywords:
+  - X-ray diffraction
+  - XRD
+  - powder indexing
+  - lattice parameter refinement
+  - Cohen's method
+  - Williamson-Hall analysis
+  - Scherrer equation
+  - multi-phase analysis
+  - Rietveld refinement
+  - FullProf
+  - GSAS-II
+  - materials science
+  - Python
+  - Streamlit
+authors:
+  - family-names: "Kounsalye"
+    given-names: "Jitendra Sambhaji"
+    email: "kjitendrasa@gmail.com"
+    affiliation: "Department of Physics, Late Rajkamalji Bharti Arts, Commerce and Smt. Sushilabai R. Bharti Science College, Arni, Dist. Yavatmal (MS), India"
+    # orcid: "https://orcid.org/0000-0000-0000-0000"   # add your ORCID iD
+preferred-citation:
+  type: article
+  title: "XRD AutoAnalyzer: A Progressive-Workflow Python Application for Multi-Phase Indexing, Constrained Cohen Lattice Refinement, Line-Broadening Analysis and Rietveld-Ready Export of X-ray Diffraction Series"
+  authors:
+    - family-names: "Kounsalye"
+      given-names: "Jitendra Sambhaji"
+      affiliation: "Department of Physics, Late Rajkamalji Bharti Arts, Commerce and Smt. Sushilabai R. Bharti Science College, Arni, Dist. Yavatmal (MS), India"
+  journal: "Computer Physics Communications"
+  year: 2026
+  status: submitted
+  # volume: ""            # complete after publication
+  # start: ""             # article number
+  # doi: "10.1016/j.cpc.2026.XXXXXX"
